@@ -1,0 +1,23 @@
+Pathway_ID,Pathway_Name,Sefirah,Deity,Seq9_Name,Seq8_Name,Seq7_Name,Primary_Ability,Secondary_Ability,Combat_Focus,Danger_Rating,Known_Deity_Count,Avg_Digestion_Days,Compatibility_Score
+1,Fool,Sefirah Castle,Lord of the Mysteries,Seer,Clown,Magician,Clowning & Illusion,Marionette Control,True,9,1,132,68.86
+2,Door,Sefirah Castle,Lord of the Mysteries,Apprentice,Trickster,Astromancer,Dimensional Traversal,Spatial Sealing,False,7,0,300,63.76
+3,Error,Sefirah Castle,Lord of the Mysteries,Marauder,Swindler,Illusionist,Reality Distortion,Existence Erasure,True,10,0,136,56.02
+4,Visionary,Chaos Sea,God Almighty,Spectator,Telepathist,Hypnotist,Telepathy,Spiritual Attunement,False,6,1,101,73.65
+5,Hanged Man,Chaos Sea,God Almighty,Secrets Suppliant,Listener,Secrets Sorcerer,Secret Perception,Hidden Truth Revelation,False,7,1,218,47.67
+6,Sun,Chaos Sea,God Almighty,Bard,Lotto,Bard Rank7,Light Manipulation,Healing & Purification,True,8,1,50,56.07
+7,Tyrant,Chaos Sea,God Almighty,Sailor,Seafarer,Ocean Songster,Storm Manipulation,Electrification,True,9,1,132,60.15
+8,White Tower,Chaos Sea,God Almighty,Reader,Melee Mage,Cryptologist,Knowledge Inscription,Rune Empowerment,False,6,0,151,65.08
+9,Darkness,River of Eternal Darkness,Eternal Darkness,Sleepless,Nightmare,Dreamwalker,Shadow Control,Fear Induction,True,9,1,244,83.18
+10,Death,River of Eternal Darkness,Eternal Darkness,Corpse Collector,Gravedigger,Corpse Handler,Death Manipulation,Corpse Animation,True,8,0,360,50.98
+11,Twilight Giant,River of Eternal Darkness,Eternal Darkness,Warrior,Pugilist,Scarlet Scholar,Giant Transformation,Physical Augmentation,True,9,0,117,68.28
+12,Red Priest,City of Calamity,Calamity of Destruction,Hunter,Provoker,Scribe,Hunting Instinct,Wilderness Survival,True,8,0,129,72.58
+13,Demoness,City of Calamity,Calamity of Destruction,Assassin,Witch,Pleasure Party Host,Seduction & Charm,Curse Casting,True,7,0,181,42.55
+14,Mother,Brood Hive,Goddess of Origin,Planter,Beastmaster,Witch Doctor,Plant Control,Biological Manipulation,True,7,1,160,73.41
+15,Moon,Brood Hive,Goddess of Origin,Apothecary,Vampire,Potions Doctor,Lunar Empowerment,Blood Manipulation,False,6,0,179,49.38
+16,Black Emperor,Tenebrous World,The Anarchy,Lawyer,Sheriff,Frenzied Mage,Imperial Dominion,Authority Projection,True,10,1,338,43.58
+17,Justiciar,Tenebrous World,The Anarchy,Arbiter,Interrogator,Judge,Law Enforcement,Truth Compulsion,False,7,0,287,92.19
+18,Wheel of Fortune,Key of Light,Key of Light,Monster,Werewolf,Calamity Hunter,Luck Manipulation,Fate Alteration,False,8,0,323,93.11
+19,Hermit,Knowledge Moor,Demon of Knowledge,Mystery Pryer,Trickmaster,Discerner,Dimensional Exile,Space Warping,False,8,0,221,84.46
+20,Paragon,Knowledge Moor,Demon of Knowledge,Savant,Archaeologist,Archaeologist Rank7,Knowledge Absorption,Perfect Memory,False,9,0,306,56.75
+21,Chained,Tenebrous World,Father of Devils,Prisoner,Lunatic,Wild Hunter,Binding & Restriction,Power Sealing,True,9,0,190,45.37
+22,Abyss,Tenebrous World,Father of Devils,Criminal,Conspiracist,Paramour,Void Manifestation,Existence Consumption,True,10,0,343,77.63

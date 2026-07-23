@@ -1,0 +1,151 @@
+Event_ID,Date,Event,Faction,Location,Impact_Score,Volume,Chapter,Category,Supernatural
+1,1349-01-01,Battle erupts in Sonia Island,Church of Storms,Bayam,1.74,8,327,Personal,True
+2,1349-01-10,Mystical anomaly detected in Bayam,Multiple,Intis Republic,9.38,6,980,Battle,True
+3,1349-01-20,Deity manifests near Hornacis Mountain,Church of Storms,Feynapotter,8.44,1,404,Battle,True
+4,1349-01-30,Battle erupts in Bayam,Church of Evernight,Loen Kingdom,2.17,2,629,Political,False
+5,1349-02-09,Ritual conducted in Hornacis Mountain,Church of Storms,Intis Republic,6.08,6,1383,Mystical,True
+6,1349-02-18,Ancient ruin discovered in Sonia Island,Church of Evernight,Hornacis Mountain,8.8,3,718,Tragedy,True
+7,1349-02-28,Klein advances to Backlund Sequence,Loen Government,Feynapotter,6.15,2,1041,Battle,True
+8,1349-03-10,Organisation clash in Intis Republic,Church of Storms,Intis Republic,9.16,7,274,Political,True
+9,1349-03-20,Tarot Club meeting at Intis Republic,Demoness Sect,Sonia Island,9.49,8,685,Discovery,True
+10,1349-03-30,Klein advances to Forsaken Land of the Gods Sequence,Unknown,Backlund,4.8,5,116,Tragedy,True
+11,1349-04-08,Alliance formed in Feynapotter,Demoness Sect,Intis Republic,4.4,2,861,Battle,False
+12,1349-04-18,Forbidden knowledge revealed in Forsaken Land of the Gods,Loen Government,Bayam,9.43,5,693,Battle,True
+13,1349-04-28,Ancient ruin discovered in Hornacis Mountain,Church of Evernight,Tingen,7.08,6,1115,Political,True
+14,1349-05-08,Forbidden knowledge revealed in Intis Republic,Demoness Sect,Sonia Island,2.04,5,1106,Mystical,True
+15,1349-05-18,Battle erupts in Sonia Island,Church of Evernight,Loen Kingdom,1.38,6,324,Battle,True
+16,1349-05-27,Klein advances to Bayam Sequence,Demoness Sect,Loen Kingdom,6.08,6,961,Discovery,True
+17,1349-06-06,Forbidden knowledge revealed in Tingen,Demoness Sect,Loen Kingdom,9.37,6,114,Battle,True
+18,1349-06-16,Mystical anomaly detected in Forsaken Land of the Gods,Church of Evernight,Loen Kingdom,8.6,6,1082,Discovery,True
+19,1349-06-26,Alliance formed in Forsaken Land of the Gods,Aurora Order,Tingen,7.08,6,154,Tragedy,False
+20,1349-07-06,Organisation clash in Intis Republic,Demoness Sect,Intis Republic,2.25,2,1428,Tragedy,True
+21,1349-07-15,Battle erupts in Intis Republic,Church of Storms,Forsaken Land of the Gods,3.29,6,1290,Personal,True
+22,1349-07-25,Mystical anomaly detected in Intis Republic,Unknown,Intis Republic,8.88,2,315,Personal,True
+23,1349-08-04,Organisation clash in Sonia Island,Loen Government,Hornacis Mountain,2.65,6,1065,Discovery,True
+24,1349-08-14,Alliance formed in Bayam,Aurora Order,Backlund,3.51,5,105,Mystical,True
+25,1349-08-24,Alliance formed in Bayam,Church of Evernight,Feynapotter,2.17,7,1217,Battle,True
+26,1349-09-02,Battle erupts in Sonia Island,Aurora Order,Forsaken Land of the Gods,7.08,6,1425,Battle,True
+27,1349-09-12,Forbidden knowledge revealed in Forsaken Land of the Gods,Fool Sequence,Forsaken Land of the Gods,9.5,3,1302,Personal,True
+28,1349-09-22,Ritual conducted in Sonia Island,Fool Sequence,Intis Republic,3.42,6,354,Discovery,True
+29,1349-10-02,Forbidden knowledge revealed in Loen Kingdom,Demoness Sect,Forsaken Land of the Gods,5.28,6,1016,Battle,True
+30,1349-10-12,Organisation clash in Loen Kingdom,Demoness Sect,Pritz Harbor,6.71,5,733,Battle,True
+31,1349-10-21,Forbidden knowledge revealed in Sonia Island,Church of Storms,Pritz Harbor,10.0,8,709,Mystical,True
+32,1349-10-31,Organisation clash in Hornacis Mountain,Unknown,Hornacis Mountain,1.94,4,1280,Political,True
+33,1349-11-10,Battle erupts in Bayam,Loen Government,Feynapotter,5.49,5,651,Personal,False
+34,1349-11-20,Organisation clash in Sonia Island,Aurora Order,Bayam,4.47,3,824,Personal,True
+35,1349-11-30,Ancient ruin discovered in Tingen,Fool Sequence,Tingen,8.79,4,947,Political,False
+36,1349-12-09,Tarot Club meeting at Bayam,Demoness Sect,Intis Republic,5.28,1,661,Battle,True
+37,1349-12-19,Deity manifests near Bayam,Multiple,Tingen,2.0,1,99,Mystical,True
+38,1349-12-29,Forbidden knowledge revealed in Backlund,Multiple,Bayam,6.71,8,588,Mystical,True
+39,1350-01-08,Klein advances to Intis Republic Sequence,Loen Government,Intis Republic,7.94,3,282,Personal,True
+40,1350-01-18,Tarot Club meeting at Hornacis Mountain,Aurora Order,Intis Republic,1.03,5,403,Mystical,True
+41,1350-01-27,Ritual conducted in Hornacis Mountain,Demoness Sect,Feynapotter,8.73,2,1133,Tragedy,False
+42,1350-02-06,Ancient ruin discovered in Hornacis Mountain,Demoness Sect,Tingen,2.67,3,700,Political,True
+43,1350-02-16,Battle erupts in Loen Kingdom,Fool Sequence,Pritz Harbor,5.97,7,199,Battle,False
+44,1350-02-26,Ritual conducted in Bayam,Fool Sequence,Loen Kingdom,4.74,4,1327,Tragedy,True
+45,1350-03-08,Organisation clash in Sonia Island,Demoness Sect,Tingen,7.48,4,327,Political,False
+46,1350-03-17,Battle erupts in Loen Kingdom,Church of Evernight,Backlund,4.34,6,154,Discovery,True
+47,1350-03-27,Tarot Club meeting at Tingen,Demoness Sect,Backlund,8.83,1,552,Personal,False
+48,1350-04-06,Klein advances to Tingen Sequence,Loen Government,Intis Republic,7.57,8,405,Mystical,True
+49,1350-04-16,Alliance formed in Tingen,Demoness Sect,Loen Kingdom,6.83,4,462,Discovery,True
+50,1350-04-26,Deity manifests near Bayam,Church of Storms,Sonia Island,8.17,3,132,Mystical,True
+51,1350-05-05,Battle erupts in Pritz Harbor,Unknown,Bayam,7.79,4,791,Tragedy,False
+52,1350-05-15,Ancient ruin discovered in Forsaken Land of the Gods,Church of Storms,Hornacis Mountain,1.32,8,874,Battle,True
+53,1350-05-25,Forbidden knowledge revealed in Hornacis Mountain,Church of Storms,Loen Kingdom,4.55,8,84,Battle,False
+54,1350-06-04,Battle erupts in Forsaken Land of the Gods,Church of Evernight,Hornacis Mountain,9.38,8,1423,Battle,True
+55,1350-06-14,Ancient ruin discovered in Bayam,Church of Evernight,Tingen,2.13,3,754,Mystical,False
+56,1350-06-23,Battle erupts in Sonia Island,Multiple,Tingen,7.63,2,628,Discovery,False
+57,1350-07-03,Alliance formed in Backlund,Demoness Sect,Hornacis Mountain,9.77,6,1133,Battle,False
+58,1350-07-13,Ancient ruin discovered in Forsaken Land of the Gods,Church of Storms,Bayam,1.47,1,221,Discovery,True
+59,1350-07-23,Battle erupts in Forsaken Land of the Gods,Church of Evernight,Loen Kingdom,7.14,4,553,Mystical,True
+60,1350-08-02,Tarot Club meeting at Tingen,Fool Sequence,Sonia Island,5.21,3,1392,Tragedy,False
+61,1350-08-11,Tarot Club meeting at Backlund,Demoness Sect,Intis Republic,6.21,5,1171,Discovery,True
+62,1350-08-21,Organisation clash in Loen Kingdom,Loen Government,Feynapotter,1.77,1,112,Tragedy,True
+63,1350-08-31,Forbidden knowledge revealed in Backlund,Unknown,Tingen,1.39,2,615,Mystical,True
+64,1350-09-10,Deity manifests near Forsaken Land of the Gods,Aurora Order,Backlund,7.0,3,924,Mystical,False
+65,1350-09-20,Deity manifests near Bayam,Demoness Sect,Bayam,8.41,7,475,Personal,True
+66,1350-09-29,Tarot Club meeting at Loen Kingdom,Aurora Order,Feynapotter,8.04,7,836,Mystical,True
+67,1350-10-09,Deity manifests near Pritz Harbor,Church of Storms,Sonia Island,5.89,6,271,Mystical,False
+68,1350-10-19,Forbidden knowledge revealed in Intis Republic,Unknown,Forsaken Land of the Gods,1.9,6,421,Political,True
+69,1350-10-29,Mystical anomaly detected in Loen Kingdom,Aurora Order,Intis Republic,7.19,2,707,Battle,False
+70,1350-11-08,Organisation clash in Loen Kingdom,Church of Storms,Tingen,3.18,2,1391,Personal,True
+71,1350-11-17,Battle erupts in Tingen,Fool Sequence,Intis Republic,9.2,6,1304,Personal,True
+72,1350-11-27,Battle erupts in Sonia Island,Aurora Order,Feynapotter,8.54,4,1307,Personal,True
+73,1350-12-07,Forbidden knowledge revealed in Loen Kingdom,Unknown,Intis Republic,7.38,4,40,Political,True
+74,1350-12-17,Deity manifests near Loen Kingdom,Multiple,Forsaken Land of the Gods,9.54,3,189,Tragedy,False
+75,1350-12-27,Klein advances to Tingen Sequence,Demoness Sect,Feynapotter,1.28,5,1188,Mystical,True
+76,1351-01-05,Ancient ruin discovered in Loen Kingdom,Church of Storms,Tingen,7.63,3,994,Battle,True
+77,1351-01-15,Mystical anomaly detected in Backlund,Demoness Sect,Loen Kingdom,3.97,5,536,Discovery,True
+78,1351-01-25,Ritual conducted in Hornacis Mountain,Unknown,Backlund,9.15,2,1028,Tragedy,True
+79,1351-02-04,Klein advances to Pritz Harbor Sequence,Church of Evernight,Feynapotter,3.4,1,290,Mystical,True
+80,1351-02-14,Deity manifests near Bayam,Church of Storms,Pritz Harbor,7.52,3,433,Political,True
+81,1351-02-23,Organisation clash in Tingen,Aurora Order,Forsaken Land of the Gods,8.9,3,471,Mystical,True
+82,1351-03-05,Ritual conducted in Loen Kingdom,Church of Storms,Feynapotter,1.37,5,1205,Mystical,False
+83,1351-03-15,Organisation clash in Loen Kingdom,Demoness Sect,Feynapotter,4.58,8,1272,Political,True
+84,1351-03-25,Forbidden knowledge revealed in Hornacis Mountain,Fool Sequence,Pritz Harbor,7.86,2,628,Personal,True
+85,1351-04-04,Battle erupts in Backlund,Church of Storms,Tingen,5.09,2,279,Personal,True
+86,1351-04-13,Alliance formed in Bayam,Aurora Order,Feynapotter,3.41,7,877,Battle,False
+87,1351-04-23,Alliance formed in Intis Republic,Church of Evernight,Backlund,2.98,8,581,Battle,True
+88,1351-05-03,Klein advances to Tingen Sequence,Multiple,Intis Republic,2.18,5,863,Personal,True
+89,1351-05-13,Battle erupts in Tingen,Loen Government,Tingen,8.71,2,254,Tragedy,True
+90,1351-05-23,Forbidden knowledge revealed in Hornacis Mountain,Fool Sequence,Backlund,6.18,8,181,Discovery,False
+91,1351-06-01,Klein advances to Pritz Harbor Sequence,Multiple,Tingen,1.69,6,681,Mystical,True
+92,1351-06-11,Alliance formed in Pritz Harbor,Church of Evernight,Backlund,4.44,8,825,Discovery,False
+93,1351-06-21,Ritual conducted in Tingen,Church of Storms,Forsaken Land of the Gods,4.31,4,700,Mystical,True
+94,1351-07-01,Organisation clash in Backlund,Demoness Sect,Backlund,2.64,7,566,Personal,True
+95,1351-07-11,Alliance formed in Loen Kingdom,Unknown,Hornacis Mountain,4.92,6,1350,Battle,False
+96,1351-07-20,Ancient ruin discovered in Feynapotter,Demoness Sect,Backlund,3.99,1,1381,Tragedy,True
+97,1351-07-30,Tarot Club meeting at Feynapotter,Multiple,Loen Kingdom,4.08,3,680,Battle,False
+98,1351-08-09,Ancient ruin discovered in Loen Kingdom,Aurora Order,Loen Kingdom,7.65,7,391,Discovery,False
+99,1351-08-19,Ancient ruin discovered in Feynapotter,Demoness Sect,Bayam,3.01,1,1109,Battle,False
+100,1351-08-29,Ritual conducted in Intis Republic,Fool Sequence,Hornacis Mountain,6.78,3,1341,Personal,True
+101,1351-09-07,Forbidden knowledge revealed in Sonia Island,Demoness Sect,Hornacis Mountain,6.14,4,212,Tragedy,False
+102,1351-09-17,Klein advances to Loen Kingdom Sequence,Aurora Order,Intis Republic,6.11,8,384,Discovery,True
+103,1351-09-27,Mystical anomaly detected in Intis Republic,Loen Government,Hornacis Mountain,6.97,2,342,Tragedy,False
+104,1351-10-07,Organisation clash in Backlund,Church of Storms,Intis Republic,5.94,6,844,Mystical,True
+105,1351-10-17,Tarot Club meeting at Bayam,Unknown,Bayam,8.91,5,1062,Battle,False
+106,1351-10-26,Mystical anomaly detected in Feynapotter,Multiple,Bayam,7.08,6,420,Tragedy,True
+107,1351-11-05,Battle erupts in Pritz Harbor,Church of Storms,Forsaken Land of the Gods,5.92,4,751,Political,True
+108,1351-11-15,Tarot Club meeting at Intis Republic,Demoness Sect,Loen Kingdom,8.47,1,1193,Battle,True
+109,1351-11-25,Deity manifests near Bayam,Church of Evernight,Backlund,6.46,5,1367,Mystical,False
+110,1351-12-05,Organisation clash in Backlund,Church of Storms,Backlund,3.62,2,306,Tragedy,True
+111,1351-12-14,Battle erupts in Sonia Island,Loen Government,Pritz Harbor,2.86,4,702,Discovery,True
+112,1351-12-24,Deity manifests near Hornacis Mountain,Demoness Sect,Pritz Harbor,2.37,5,869,Mystical,False
+113,1352-01-03,Tarot Club meeting at Forsaken Land of the Gods,Unknown,Sonia Island,9.1,4,537,Political,True
+114,1352-01-13,Battle erupts in Tingen,Aurora Order,Tingen,7.39,8,1136,Tragedy,True
+115,1352-01-23,Tarot Club meeting at Loen Kingdom,Loen Government,Forsaken Land of the Gods,9.44,4,1435,Personal,True
+116,1352-02-01,Organisation clash in Intis Republic,Demoness Sect,Sonia Island,6.43,2,206,Battle,True
+117,1352-02-11,Klein advances to Backlund Sequence,Loen Government,Sonia Island,5.26,7,1209,Discovery,True
+118,1352-02-21,Mystical anomaly detected in Hornacis Mountain,Church of Storms,Feynapotter,1.54,3,1406,Personal,True
+119,1352-03-02,Ritual conducted in Loen Kingdom,Unknown,Feynapotter,7.04,5,496,Tragedy,True
+120,1352-03-12,Organisation clash in Backlund,Aurora Order,Sonia Island,6.24,8,1403,Tragedy,True
+121,1352-03-21,Forbidden knowledge revealed in Bayam,Demoness Sect,Hornacis Mountain,9.91,2,1071,Mystical,False
+122,1352-03-31,Deity manifests near Hornacis Mountain,Fool Sequence,Tingen,3.15,4,504,Tragedy,True
+123,1352-04-10,Deity manifests near Feynapotter,Multiple,Forsaken Land of the Gods,5.78,8,1046,Discovery,True
+124,1352-04-20,Ancient ruin discovered in Intis Republic,Aurora Order,Sonia Island,6.86,2,213,Personal,False
+125,1352-04-30,Alliance formed in Bayam,Fool Sequence,Backlund,6.8,7,310,Discovery,True
+126,1352-05-09,Ritual conducted in Forsaken Land of the Gods,Loen Government,Tingen,6.05,8,661,Political,True
+127,1352-05-19,Mystical anomaly detected in Feynapotter,Church of Evernight,Feynapotter,7.99,8,753,Political,False
+128,1352-05-29,Battle erupts in Intis Republic,Aurora Order,Backlund,2.84,3,272,Battle,False
+129,1352-06-08,Organisation clash in Backlund,Loen Government,Feynapotter,7.53,6,938,Battle,False
+130,1352-06-18,Forbidden knowledge revealed in Pritz Harbor,Fool Sequence,Feynapotter,6.58,5,1226,Political,False
+131,1352-06-27,Organisation clash in Forsaken Land of the Gods,Church of Storms,Tingen,9.06,3,32,Tragedy,False
+132,1352-07-07,Ancient ruin discovered in Loen Kingdom,Church of Storms,Feynapotter,8.62,1,443,Discovery,True
+133,1352-07-17,Forbidden knowledge revealed in Backlund,Church of Evernight,Bayam,3.84,5,162,Political,False
+134,1352-07-27,Tarot Club meeting at Tingen,Multiple,Loen Kingdom,3.49,3,767,Battle,True
+135,1352-08-06,Ritual conducted in Backlund,Aurora Order,Bayam,9.83,4,254,Political,False
+136,1352-08-15,Ancient ruin discovered in Hornacis Mountain,Aurora Order,Loen Kingdom,5.75,5,521,Tragedy,True
+137,1352-08-25,Forbidden knowledge revealed in Loen Kingdom,Aurora Order,Pritz Harbor,9.16,5,977,Political,True
+138,1352-09-04,Klein advances to Sonia Island Sequence,Multiple,Pritz Harbor,2.47,2,10,Discovery,True
+139,1352-09-14,Battle erupts in Pritz Harbor,Loen Government,Feynapotter,6.79,4,726,Personal,False
+140,1352-09-24,Tarot Club meeting at Intis Republic,Unknown,Forsaken Land of the Gods,8.29,1,505,Tragedy,True
+141,1352-10-03,Klein advances to Loen Kingdom Sequence,Unknown,Forsaken Land of the Gods,9.53,6,785,Battle,False
+142,1352-10-13,Deity manifests near Hornacis Mountain,Church of Evernight,Loen Kingdom,4.04,8,436,Discovery,False
+143,1352-10-23,Forbidden knowledge revealed in Feynapotter,Aurora Order,Backlund,7.52,7,1135,Political,True
+144,1352-11-02,Ancient ruin discovered in Tingen,Loen Government,Tingen,5.85,3,153,Political,False
+145,1352-11-12,Deity manifests near Loen Kingdom,Church of Storms,Feynapotter,1.55,2,917,Personal,False
+146,1352-11-21,Ancient ruin discovered in Loen Kingdom,Fool Sequence,Tingen,7.21,3,869,Battle,True
+147,1352-12-01,Tarot Club meeting at Hornacis Mountain,Loen Government,Bayam,7.21,1,1126,Battle,True
+148,1352-12-11,Forbidden knowledge revealed in Tingen,Multiple,Forsaken Land of the Gods,9.38,8,753,Mystical,True
+149,1352-12-21,Battle erupts in Sonia Island,Unknown,Hornacis Mountain,5.48,1,1215,Battle,True
+150,1352-12-31,Mystical anomaly detected in Forsaken Land of the Gods,Unknown,Bayam,3.07,5,563,Personal,True

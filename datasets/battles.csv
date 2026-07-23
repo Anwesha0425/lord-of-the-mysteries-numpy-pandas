@@ -1,0 +1,61 @@
+Battle_ID,Date,Location,Participant1,Participant2,Winner,Casualties,Duration_Minutes,Destruction_Level,Volume,Supernatural_Used
+1,1349-06-01,Sonia Island,Aurora Mage A,Aurora Mage A,Aurora Mage A,2,41.6,8,4,True
+2,1349-06-23,Loen Kingdom,Storm Sailor A,Alger Wilson,Draw,5,18.4,2,7,True
+3,1349-07-15,Intis Republic,Demoness Cultist A,Darkwill,Draw,2,15.0,10,1,False
+4,1349-08-06,Loen Kingdom,Darkwill,Church Knight A,Darkwill,1,1.0,9,3,True
+5,1349-08-28,Hornacis Mountain,Demoness Cultist A,Emlyn White,Draw,3,35.1,7,2,True
+6,1349-09-19,Sonia Island,Anderson Hood,Alger Wilson,Anderson Hood,2,36.0,6,3,False
+7,1349-10-12,Backlund,Iron Blood Agent A,Demoness Cultist A,Iron Blood Agent A,1,22.7,1,3,True
+8,1349-11-03,Hornacis Mountain,Demoness Cultist A,Leonard Mitchell,Leonard Mitchell,0,1.0,1,5,False
+9,1349-11-25,Pritz Harbor,Anderson Hood,Night Watcher A,Night Watcher A,3,1.0,2,3,True
+10,1349-12-17,Sonia Island,Dunn Smith,Church Knight A,Draw,0,3.8,6,3,True
+11,1350-01-08,Feynapotter,Night Watcher A,Danitz,Draw,1,2.1,6,8,True
+12,1350-01-31,Sonia Island,Alger Wilson,Storm Sailor A,Alger Wilson,4,7.6,2,4,False
+13,1350-02-22,Feynapotter,Demoness Cultist A,Alger Wilson,Draw,0,38.4,1,2,True
+14,1350-03-16,Tingen,Aurora Mage A,Audrey Hall,Aurora Mage A,0,9.6,10,8,True
+15,1350-04-07,Intis Republic,Fallen Cultist A,Audrey Hall,Fallen Cultist A,1,1.0,5,8,True
+16,1350-04-29,Bayam,Dunn Smith,Alger Wilson,Draw,2,5.0,5,4,True
+17,1350-05-21,Sonia Island,Fors Wall,Beyonder NPC A,Fors Wall,1,1.0,2,4,True
+18,1350-06-13,Forsaken Land of the Gods,Night Watcher A,Church Knight A,Church Knight A,3,1.0,6,1,True
+19,1350-07-05,Pritz Harbor,Dunn Smith,Night Watcher A,Draw,4,4.8,9,4,False
+20,1350-07-27,Hornacis Mountain,Anderson Hood,Beyonder NPC A,Beyonder NPC A,2,4.8,2,5,True
+21,1350-08-18,Pritz Harbor,Klein Moretti,Darkwill,Draw,3,23.2,10,5,True
+22,1350-09-09,Loen Kingdom,Night Watcher A,Audrey Hall,Night Watcher A,0,55.2,2,8,True
+23,1350-10-02,Bayam,Emlyn White,Klein Moretti,Draw,2,7.0,3,7,False
+24,1350-10-24,Loen Kingdom,Beyonder NPC A,Derrick Berg,Derrick Berg,2,8.4,7,1,True
+25,1350-11-15,Tingen,Dunn Smith,Church Knight A,Dunn Smith,1,27.9,6,7,True
+26,1350-12-07,Bayam,Leonard Mitchell,Klein Moretti,Draw,2,4.7,8,7,True
+27,1350-12-29,Bayam,Klein Moretti,Church Knight A,Draw,2,2.6,8,8,True
+28,1351-01-21,Loen Kingdom,Demoness Cultist A,Demoness Cultist A,Draw,2,28.8,6,6,True
+29,1351-02-12,Feynapotter,Anderson Hood,Church Knight A,Church Knight A,1,1.0,10,8,True
+30,1351-03-06,Loen Kingdom,Emlyn White,Night Watcher A,Night Watcher A,3,14.5,3,2,True
+31,1351-03-28,Pritz Harbor,Night Watcher A,Alger Wilson,Draw,4,12.4,3,2,True
+32,1351-04-19,Feynapotter,Audrey Hall,Alger Wilson,Audrey Hall,2,6.4,1,4,True
+33,1351-05-11,Pritz Harbor,Church Knight A,Danitz,Church Knight A,3,5.7,7,4,True
+34,1351-06-03,Tingen,Derrick Berg,Emlyn White,Emlyn White,3,22.2,5,6,True
+35,1351-06-25,Hornacis Mountain,Klein Moretti,Aurora Mage A,Klein Moretti,3,1.4,4,4,True
+36,1351-07-17,Backlund,Beyonder NPC A,Audrey Hall,Audrey Hall,5,4.1,10,2,True
+37,1351-08-08,Feynapotter,Aurora Mage A,Dunn Smith,Draw,1,19.8,4,7,True
+38,1351-08-30,Tingen,Audrey Hall,Audrey Hall,Audrey Hall,3,11.9,4,8,True
+39,1351-09-22,Forsaken Land of the Gods,Danitz,Derrick Berg,Derrick Berg,1,2.1,6,3,True
+40,1351-10-14,Tingen,Audrey Hall,Storm Sailor A,Draw,0,32.1,8,5,True
+41,1351-11-05,Loen Kingdom,Danitz,Derrick Berg,Danitz,1,7.5,8,3,True
+42,1351-11-27,Loen Kingdom,Klein Moretti,Aurora Mage A,Aurora Mage A,1,26.4,5,3,True
+43,1351-12-19,Backlund,Sharron,Anderson Hood,Anderson Hood,3,23.2,6,2,True
+44,1352-01-11,Tingen,Alger Wilson,Aurora Mage A,Draw,1,14.7,4,3,True
+45,1352-02-02,Intis Republic,Night Watcher A,Church Knight A,Night Watcher A,2,10.2,9,8,True
+46,1352-02-24,Hornacis Mountain,Derrick Berg,Night Watcher A,Night Watcher A,3,58.3,8,6,True
+47,1352-03-17,Loen Kingdom,Beyonder NPC A,Beyonder NPC A,Draw,2,2.3,10,1,True
+48,1352-04-08,Backlund,Emlyn White,Emlyn White,Emlyn White,3,19.4,10,4,True
+49,1352-04-30,Hornacis Mountain,Alger Wilson,Sharron,Draw,3,3.2,1,1,False
+50,1352-05-23,Tingen,Sharron,Audrey Hall,Sharron,2,6.2,2,7,True
+51,1352-06-14,Tingen,Storm Sailor A,Fallen Cultist A,Storm Sailor A,0,5.5,9,8,True
+52,1352-07-06,Bayam,Fors Wall,Fallen Cultist A,Fors Wall,3,44.1,8,8,True
+53,1352-07-28,Backlund,Night Watcher A,Fors Wall,Night Watcher A,1,51.3,3,5,True
+54,1352-08-19,Loen Kingdom,Darkwill,Fallen Cultist A,Fallen Cultist A,1,3.0,8,8,True
+55,1352-09-11,Intis Republic,Anderson Hood,Audrey Hall,Audrey Hall,5,1.0,1,4,True
+56,1352-10-03,Tingen,Storm Sailor A,Darkwill,Storm Sailor A,2,19.1,10,8,True
+57,1352-10-25,Intis Republic,Iron Blood Agent A,Audrey Hall,Iron Blood Agent A,5,8.1,4,3,False
+58,1352-11-16,Tingen,Darkwill,Sharron,Darkwill,0,1.4,3,5,True
+59,1352-12-08,Loen Kingdom,Emlyn White,Beyonder NPC A,Beyonder NPC A,2,17.3,6,4,True
+60,1352-12-31,Hornacis Mountain,Beyonder NPC A,Storm Sailor A,Beyonder NPC A,2,11.8,7,6,True

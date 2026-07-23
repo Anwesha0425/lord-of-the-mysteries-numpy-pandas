@@ -1,0 +1,101 @@
+Artifact_ID,Sealed_Number,Name,Grade,Risk_Level,Owner,Status,Location,Acquired_Year,Estimated_Value_Pounds,Pathway_Origin
+1,SA-1000,Divine Artifact #0,7,7.6,Secret Order,Sealed,Forsaken Land of the Gods,1304,197967.52,Death
+2,SA-1001,Ritual Candle #1,8,9.2,Demoness Sect,Sealed,Backlund,1319,140282.62,White Tower
+3,SA-1002,Divine Artifact #2,6,8.0,The Rose School of Thought,Sealed,Bayam,1307,65971.64,Black Emperor
+4,SA-1003,Inscription Tablet #3,7,8.3,Crescent Moon Order,Destroyed,Intis Republic,1342,60257.48,Justiciar
+5,SA-1004,Corrupted Relic #4,8,8.5,Unknown,Sealed,Pritz Harbor,1311,34287.28,Hanged Man
+6,SA-1005,Forbidden Object #5,8,9.3,Fallen Creator Cult,Sealed,Intis Republic,1300,13880.44,Visionary
+7,SA-1006,Sealed Artifact #6,2,3.1,Church of the God of Combat,Sealed,Backlund,1319,18575.06,Wheel of Fortune
+8,SA-1007,Mystical Item #7,5,6.6,,Lost,,1327,19144.46,Hermit
+9,SA-1008,Alchemy Array #8,4,4.2,Aurora Order,Destroyed,Tingen,1342,80527.78,Visionary
+10,SA-1009,Sealed Artifact #9,2,3.5,,Lost,,1336,100223.52,Tyrant
+11,SA-1010,Alchemy Array #10,6,7.1,Church of the God of Combat,Active,Hornacis Mountain,1346,83763.17,Death
+12,SA-1011,Beyonder Fragment #11,6,7.9,Night Watchers,Active,Backlund,1336,5690.41,Wheel of Fortune
+13,SA-1012,Sealed Artifact #12,7,7.7,Aurora Order,Sealed,Intis Republic,1311,23844.85,Hermit
+14,SA-1013,Forbidden Object #13,2,3.3,Crescent Moon Order,Destroyed,Feynapotter,1336,2310.68,Visionary
+15,SA-1014,Ritual Candle #14,7,8.9,,Lost,,1348,73589.95,Death
+16,SA-1015,Inscription Tablet #15,6,6.2,Fallen Creator Cult,Active,Feynapotter,1348,86938.94,Fool
+17,SA-1016,Corrupted Relic #16,6,7.9,,Lost,,1343,155958.34,Wheel of Fortune
+18,SA-1017,Corrupted Relic #17,7,8.4,,Lost,,1327,40359.21,Hanged Man
+19,SA-1018,Inscription Tablet #18,6,6.1,Secret Order,Active,Hornacis Mountain,1346,138986.23,Moon
+20,SA-1019,Spirit Medium #19,4,4.6,Psychiatry Faculty,Destroyed,Tingen,1314,84113.7,Justiciar
+21,SA-1020,Beyonder Fragment #20,7,8.4,Secret Order,Destroyed,Bayam,1305,26708.29,Error
+22,SA-1021,Alchemy Array #21,4,4.1,Church of the God of Combat,Active,Intis Republic,1343,81271.99,Red Priest
+23,SA-1022,Forbidden Object #22,1,2.2,Church of the God of Combat,Active,Pritz Harbor,1319,4710.8,Door
+24,SA-1023,Divine Artifact #23,7,7.7,Fallen Creator Cult,Sealed,Intis Republic,1349,24654.87,Fool
+25,SA-1024,Sealed Artifact #24,4,5.2,Church of the Evernight,Active,Intis Republic,1313,41887.27,Chained
+26,SA-1025,Beyonder Fragment #25,6,6.1,Unknown,Sealed,Forsaken Land of the Gods,1301,23883.86,Justiciar
+27,SA-1026,Sealed Artifact #26,4,5.7,Hermitage of Fate,Active,Loen Kingdom,1308,39792.66,Abyss
+28,SA-1027,Forbidden Object #27,7,8.9,Aurora Order,Destroyed,Backlund,1336,65882.42,Black Emperor
+29,SA-1028,Mystical Item #28,3,4.9,Secret Order,Active,Loen Kingdom,1319,24864.81,Hanged Man
+30,SA-1029,Mystical Item #29,8,9.5,Tarot Club,Sealed,Hornacis Mountain,1325,38297.04,Moon
+31,SA-1030,Beyonder Fragment #30,6,6.3,Fallen Creator Cult,Sealed,Pritz Harbor,1328,47710.76,Error
+32,SA-1031,Ritual Candle #31,2,3.5,Unknown,Sealed,Tingen,1300,18150.86,Tyrant
+33,SA-1032,Forbidden Object #32,5,5.0,,Lost,,1334,39448.43,Twilight Giant
+34,SA-1033,Forbidden Object #33,8,8.0,Unknown,Sealed,Hornacis Mountain,1305,47019.33,Death
+35,SA-1034,Inscription Tablet #34,5,5.6,Unknown,Sealed,Sonia Island,1336,738.78,Darkness
+36,SA-1035,Ritual Candle #35,3,4.0,Crescent Moon Order,Sealed,Sonia Island,1304,26533.71,Mother
+37,SA-1036,Alchemy Array #36,5,6.5,,Lost,,1332,9222.85,Demoness
+38,SA-1037,Alchemy Array #37,5,6.4,,Lost,,1348,51441.62,Door
+39,SA-1038,Divine Artifact #38,6,6.9,Unknown,Sealed,Loen Kingdom,1350,85463.29,Error
+40,SA-1039,Corrupted Relic #39,6,6.5,The Rose School of Thought,Sealed,Intis Republic,1313,41642.29,Tyrant
+41,SA-1040,Mystical Item #40,5,7.0,Church of the Evernight,Active,Bayam,1311,39084.02,Chained
+42,SA-1041,Alchemy Array #41,3,3.9,Hermitage of Fate,Active,Sonia Island,1341,90772.49,Wheel of Fortune
+43,SA-1042,Ritual Candle #42,6,6.9,Church of the God of Combat,Active,Pritz Harbor,1319,112704.71,Error
+44,SA-1043,Forbidden Object #43,5,5.3,Machinery Hivemind,Sealed,Hornacis Mountain,1349,122808.1,Death
+45,SA-1044,Alchemy Array #44,2,3.6,Tarot Club,Active,Feynapotter,1323,33615.06,Abyss
+46,SA-1045,Forbidden Object #45,7,8.4,Church of the God of Combat,Sealed,Sonia Island,1342,8072.34,Tyrant
+47,SA-1046,Alchemy Array #46,6,6.4,,Lost,,1333,9680.01,Darkness
+48,SA-1047,Mystical Item #47,6,6.2,Hermitage of Fate,Active,Feynapotter,1324,44871.89,Justiciar
+49,SA-1048,Sealed Artifact #48,7,8.4,Iron Blood Cross Order,Sealed,Sonia Island,1349,19771.87,Twilight Giant
+50,SA-1049,Alchemy Array #49,5,6.3,Hermitage of Fate,Sealed,Forsaken Land of the Gods,1328,32379.59,Tyrant
+51,SA-1050,Ritual Candle #50,7,7.5,Tarot Club,Active,Backlund,1338,35103.48,Mother
+52,SA-1051,Alchemy Array #51,5,6.9,,Lost,,1330,39860.34,Hermit
+53,SA-1052,Corrupted Relic #52,1,1.3,Tarot Club,Active,Intis Republic,1346,13738.75,Visionary
+54,SA-1053,Mystical Item #53,5,5.9,Hermitage of Fate,Active,Intis Republic,1342,62849.5,Sun
+55,SA-1054,Ritual Candle #54,5,6.9,,Lost,,1349,36827.18,Death
+56,SA-1055,Inscription Tablet #55,6,6.8,Fallen Creator Cult,Active,Forsaken Land of the Gods,1322,103691.06,Tyrant
+57,SA-1056,Ritual Candle #56,2,3.3,Unknown,Sealed,Intis Republic,1343,11272.65,Demoness
+58,SA-1057,Corrupted Relic #57,2,2.8,,Lost,,1337,45405.12,Mother
+59,SA-1058,Sealed Artifact #58,4,4.5,Demoness Sect,Sealed,Tingen,1319,2957.93,Visionary
+60,SA-1059,Mystical Item #59,4,6.0,The Rose School of Thought,Sealed,Hornacis Mountain,1322,123742.65,White Tower
+61,SA-1060,Inscription Tablet #60,6,6.8,Night Watchers,Destroyed,Loen Kingdom,1344,63799.3,Hanged Man
+62,SA-1061,Corrupted Relic #61,4,5.8,Demoness Sect,Sealed,Intis Republic,1351,19126.24,Fool
+63,SA-1062,Corrupted Relic #62,6,6.5,Church of the God of Combat,Sealed,Pritz Harbor,1315,13175.55,Visionary
+64,SA-1063,Beyonder Fragment #63,5,5.4,Crescent Moon Order,Sealed,Tingen,1349,32617.85,Error
+65,SA-1064,Mystical Item #64,5,5.1,Church of the God of Combat,Destroyed,Sonia Island,1341,10818.22,Darkness
+66,SA-1065,Ritual Candle #65,7,8.3,Crescent Moon Order,Sealed,Backlund,1307,12734.37,White Tower
+67,SA-1066,Forbidden Object #66,5,5.7,Machinery Hivemind,Sealed,Pritz Harbor,1349,48031.96,Fool
+68,SA-1067,Sealed Artifact #67,6,7.7,Psychiatry Faculty,Sealed,Feynapotter,1320,44424.99,Sun
+69,SA-1068,Forbidden Object #68,5,5.9,Secret Order,Sealed,Backlund,1300,55447.68,Darkness
+70,SA-1069,Ritual Candle #69,4,5.9,Crescent Moon Order,Sealed,Hornacis Mountain,1307,106145.82,Tyrant
+71,SA-1070,Ritual Candle #70,8,8.4,Tarot Club,Sealed,Hornacis Mountain,1328,60787.45,Visionary
+72,SA-1071,Mystical Item #71,3,4.7,Fallen Creator Cult,Active,Forsaken Land of the Gods,1331,26091.67,Demoness
+73,SA-1072,Ritual Candle #72,2,3.6,Aurora Order,Sealed,Bayam,1337,1878.0,Justiciar
+74,SA-1073,Beyonder Fragment #73,6,7.5,Aurora Order,Sealed,Forsaken Land of the Gods,1304,75873.45,Door
+75,SA-1074,Inscription Tablet #74,1,2.7,Tarot Club,Sealed,Tingen,1346,5106.68,Hanged Man
+76,SA-1075,Ritual Candle #75,7,8.5,Fallen Creator Cult,Sealed,Backlund,1321,263227.0,Red Priest
+77,SA-1076,Forbidden Object #76,5,6.3,Iron Blood Cross Order,Active,Bayam,1346,86629.46,Chained
+78,SA-1077,Ritual Candle #77,7,7.3,,Lost,,1333,51740.6,White Tower
+79,SA-1078,Beyonder Fragment #78,6,6.1,Iron Blood Cross Order,Sealed,Feynapotter,1300,7890.13,Sun
+80,SA-1079,Alchemy Array #79,6,7.8,Psychiatry Faculty,Sealed,Backlund,1325,117716.92,White Tower
+81,SA-1080,Alchemy Array #80,8,9.2,Demoness Sect,Sealed,Forsaken Land of the Gods,1342,128667.52,Wheel of Fortune
+82,SA-1081,Corrupted Relic #81,4,5.6,,Lost,,1309,8162.33,Error
+83,SA-1082,Sealed Artifact #82,8,9.0,,Lost,,1329,27996.18,Abyss
+84,SA-1083,Divine Artifact #83,2,2.2,Demoness Sect,Active,Bayam,1349,31540.12,Red Priest
+85,SA-1084,Inscription Tablet #84,5,5.3,Church of the Evernight,Sealed,Feynapotter,1317,10242.38,Error
+86,SA-1085,Spirit Medium #85,4,5.4,Secret Order,Destroyed,Intis Republic,1316,99920.89,Abyss
+87,SA-1086,Corrupted Relic #86,5,5.9,Church of the Evernight,Sealed,Hornacis Mountain,1325,27628.19,Sun
+88,SA-1087,Sealed Artifact #87,3,3.4,Church of the God of Combat,Sealed,Hornacis Mountain,1307,2731.86,Door
+89,SA-1088,Alchemy Array #88,7,8.0,Hermitage of Fate,Sealed,Loen Kingdom,1346,118401.81,Red Priest
+90,SA-1089,Forbidden Object #89,7,7.1,Church of the God of Combat,Sealed,Tingen,1339,32733.54,Door
+91,SA-1090,Spirit Medium #90,8,9.2,Hermitage of Fate,Destroyed,Tingen,1348,59808.13,Sun
+92,SA-1091,Sealed Artifact #91,3,3.5,,Lost,,1311,3573.79,Justiciar
+93,SA-1092,Sealed Artifact #92,6,7.6,Night Watchers,Sealed,Backlund,1326,155.24,Error
+94,SA-1093,Corrupted Relic #93,5,5.6,Psychiatry Faculty,Active,Pritz Harbor,1307,50803.51,Door
+95,SA-1094,Spirit Medium #94,4,4.9,Crescent Moon Order,Destroyed,Intis Republic,1324,28958.71,Paragon
+96,SA-1095,Mystical Item #95,4,4.0,,Lost,,1345,36010.65,White Tower
+97,SA-1096,Divine Artifact #96,5,5.1,Hermitage of Fate,Active,Pritz Harbor,1303,78931.82,Abyss
+98,SA-1097,Mystical Item #97,6,6.8,Iron Blood Cross Order,Destroyed,Pritz Harbor,1332,62410.29,Red Priest
+99,SA-1098,Spirit Medium #98,5,6.0,Demoness Sect,Destroyed,Bayam,1300,9604.87,Visionary
+100,SA-1099,Mystical Item #99,5,6.2,,Lost,,1318,22374.74,Hanged Man
